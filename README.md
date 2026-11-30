@@ -1,2 +1,5 @@
 # echo-build
-Lightweight Solidity utilities and helpers (echo-build)
+
+Lightweight `Solidity` utilities maintained by @vortexhqxo.
+
+- Focus: Auth flows, sessions, and the edge cases around them.
